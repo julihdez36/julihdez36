@@ -26,7 +26,7 @@
 
 ## Languages and Tools:
 
-[![My Skills](https://skillicons.dev/icons?i=python,r,c,sklearn,tensorflow,pytorch,django,mysql,postgres,latex,md,git,github,docker,powershell)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i= linux,bash,git,github,gitlab,docker,python,r,c,sklearn,pytorch,django,postgres,latex)](https://skillicons.dev)
 
 
 <!-- 
