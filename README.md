@@ -1,24 +1,18 @@
 ## 👨🏻‍💻 &nbsp;About Me
 
-<!-- 👨‍💻 &nbsp; Temporarily living in Brisbane, Australia \  -->
-💡   Passionate about science, technology, and philosophy.
+Data Scientist | Scientific Computing | Linux Enthusiast
 
-🎓   Degree in Mathematical Economics, Specialist in Statistics and Econometrics, and Master's degree holder in Economic Sciences. Currently an undergraduate student in Mathematics.
+I work with **R, Python, and C**, with a strong interest in programming, mathematics, and science.
 
-🧠   Interested in the study of stochastic processes, complex systems, dynamic systems, nonlinearity, complex networks, cellular automata, agent-based models, game theory, microeconomics, and machine learning.
-
-✍️   In my free time, I enjoy scientific philosophy—particularly the philosophy of mathematics—and science communication in general, with a special interest in economics and evolutionary biology.
-
-## My Research Interest:
-
-
-- Stochastic processes
-- Complex systems and nonlinear dynamics
-- Complex networks
-- Game theory and microeconomics
-- Agent-based models
-- Cellular automata
+I'm particularly interested in:
+- Scientific computing and computational mathematics
+- Statistics and stochastic processes
+- Complex systems and mathematical modelling
+- Data science and machine learning
+- Open-source software and Linux
 - Machine learning and statistical learning
+
+I enjoy programming, learning new things, and exploring ideas across scientific and computational fields.
 
 <!-- ## Languages and Tools:
 
