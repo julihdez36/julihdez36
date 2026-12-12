@@ -10,7 +10,6 @@ I'm particularly interested in:
 - Complex systems and mathematical modelling
 - Data science and machine learning
 - Open-source software and Linux
-- Machine learning and statistical learning
 
 I enjoy programming, learning new things, and exploring ideas across scientific and computational fields.
 
